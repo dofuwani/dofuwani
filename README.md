@@ -2,7 +2,7 @@
 
 [![Hits](https://hits.sh/github.com/pvrpss.svg?style=plastic&label=chooms&color=4b4b4b&labelColor=000000)](https://hits.sh/github.com/pvrpss/)
 
-  <img align="left" width="300" src="https://files.catbox.moe/30ldq1.png" style="margin-right: 160px;" />
+  <img align="left" width="300" src="https://cdn.corenexis.com/f/dr5t8GSe.png" style="margin-right: 160px;" />
 
 [![Typing SVG](https://readme-typing-svg.demolab.com?font=Mountains+of+Christmas&pause=1000&color=760000&width=435&lines=%22+Told+you%2C+Johnny+boy.;Told+you+I'd+end+you+someday.+%22)](https://git.io/typing-svg)
 
