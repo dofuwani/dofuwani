@@ -1,6 +1,6 @@
 <div align="center"> 
 
-[![Hits](https://hits.sh/github.com/pvrpss.svg?style=plastic&label=chooms&color=4b4b4b&labelColor=000000)](https://hits.sh/github.com/pvrpss/)
+[![Hits](https://hits.sh/github.com/pvrpss.svg?style=plastic&label=chooms&color=FBA2C4FF&labelColor=FBF5F9FF)](https://hits.sh/github.com/pvrpss/)
 
   <img align="left" width="300" src="https://cdn.corenexis.com/f/dr5t8GSe.png" style="margin-right: 160px;" />
 
