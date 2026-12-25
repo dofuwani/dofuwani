@@ -9,12 +9,12 @@
 <details closed>
    <summary>ㅤ ㅤ⋆˚𖤓˖°ㅤмσυяη, ƒєм ρяηѕ
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&duration=1&pause=10000&color=4B4B4B&width=435&lines=%E3%85%A4%E3%85%A4%E3%85%A4%E3%85%A4%E3%85%A4%E3%85%A4%E3%85%A4%E3%85%A4%E3%85%A4%E3%85%A4%E3%85%A4%E2%97%A1%E2%97%A1%E2%97%A1)](https://git.io/typing-svg)
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&duration=1&pause=10000&color=b3b3b3&width=435&lines=%E3%85%A4%E3%85%A4%E3%85%A4%E3%85%A4%E3%85%A4%E3%85%A4%E3%85%A4%E3%85%A4%E3%85%A4%E3%85%A4%E3%85%A4%E2%97%A1%E2%97%A1%E2%97%A1)](https://git.io/typing-svg)
 
 <details closed>
    <summary>ㅤ ㅤ⋆˚𖤓˖°ㅤc+н ƒяєєℓу
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&duration=1&pause=10000&color=b3b3b3&width=435&lines=%E3%85%A4%E3%85%A4%E3%85%A4%E3%85%A4%E3%85%A4%E3%85%A4%E3%85%A4%E3%85%A4%E3%85%A4%E3%85%A4%E3%85%A4%E2%97%A1%E2%97%A1%E2%97%A1)](https://git.io/typing-svg)
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&duration=1&pause=10000&color=FBA2C4FF&width=435&lines=%E3%85%A4%E3%85%A4%E3%85%A4%E3%85%A4%E3%85%A4%E3%85%A4%E3%85%A4%E3%85%A4%E3%85%A4%E3%85%A4%E3%85%A4%E2%97%A1%E2%97%A1%E2%97%A1)](https://git.io/typing-svg)
 
 [van](https://github.com/nervousrescue) . [fang](https://github.com/viciousfangs) . [bell](https://github.com/ImLiterallyBell) . [vil](https://github.com/vilzkz)
    
