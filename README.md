@@ -4,7 +4,7 @@
 
   <img align="left" width="300" src="https://files.catbox.moe/817118.png" style="margin-right: 160px;" />
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Mountains+of+Christmas&size=25&pause=1000&color=FBA2C4&width=435&lines=hold+on+til'+the+end+because;all+I+wanna+do%2C+all+I+wanna+do;all+I+wanna+do+is+touch+you!)](https://git.io/typing-svg)
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Mountains+of+Christmas&size=23&pause=1000&color=433629&width=435&lines=its+not+up+to+you;it+never+really+was)](https://git.io/typing-svg)
 
 <details closed>
    <summary>ㅤ ㅤ⋆˚𖤓˖°ㅤмσυяη, ƒєм ρяηѕ
