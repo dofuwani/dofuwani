@@ -1,6 +1,6 @@
 <div align="center"> 
 
-[![Hits](https://hits.sh/github.com/pvrpss.svg?style=plastic&label=chooms&color=FBA2C4FF&labelColor=FBF5F9FF)](https://hits.sh/github.com/pvrpss/)
+[![Hits](https://hits.sh/github.com/pvrpss.svg?style=plastic&label=chooms&color=998D6E&labelColor=FBF5F9FF)](https://hits.sh/github.com/pvrpss/)
 
   <img align="left" width="300" src="https://files.catbox.moe/817118.png" style="margin-right: 160px;" />
 
@@ -14,7 +14,7 @@
 <details closed>
    <summary>ㅤ ㅤ⋆˚𖤓˖°ㅤc+н ƒяєєℓу
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&duration=1&pause=10000&color=FBA2C4FF&width=435&lines=%E3%85%A4%E3%85%A4%E3%85%A4%E3%85%A4%E3%85%A4%E3%85%A4%E3%85%A4%E3%85%A4%E3%85%A4%E3%85%A4%E3%85%A4%E2%97%A1%E2%97%A1%E2%97%A1)](https://git.io/typing-svg)
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&duration=1&pause=10000&color=998D6E&width=435&lines=%E3%85%A4%E3%85%A4%E3%85%A4%E3%85%A4%E3%85%A4%E3%85%A4%E3%85%A4%E3%85%A4%E3%85%A4%E3%85%A4%E3%85%A4%E2%97%A1%E2%97%A1%E2%97%A1)](https://git.io/typing-svg)
 
 [van](https://github.com/nervousrescue) . [fang](https://github.com/viciousfangs) . [bell](https://github.com/ImLiterallyBell) . [vil](https://github.com/vilzkz)
    
